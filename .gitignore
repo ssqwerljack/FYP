@@ -1,0 +1,31 @@
+﻿# Virtual Environment
+myenv/
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.idea/
+
+# Large data files
+fyp/*.xml
+fyp/output2.xml
+fyp/data-*.xml
+
+# Google Cloud Secrets - NEVER COMMIT THESE
+fyp/outputVoice/*.json
+*.json
+
+# Logs and temp
+*.log
+outputVoice/
+
+# OS
+.DS_Store
+Thumbs.db
